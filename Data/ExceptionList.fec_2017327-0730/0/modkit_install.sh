@@ -80,7 +80,7 @@ done
 if [[ -e "$modkitPersistPath/Logs" ]]; then
     echo "copying logs to media from Post & Persist"
     cp -rf "$modkitPersistPath/Logs/." "$MEDIA_PATH/Logs"
-    rm -rf "$modkitPersistPath/Logs/*"
+    rm -rf "$modkitPersistPath"/Logs/*
 fi
 
 is_elf_binary() {
